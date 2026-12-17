@@ -1,0 +1,41 @@
+{
+	"@metadata": {
+		"authors": [
+			"Saraiki",
+			"Tauqeerkhansurani"
+		]
+	},
+	"database-maintenance": "وکی دی سنبھال تھیندی پئی ہے",
+	"wiki-scheduled-database-maintenance": "Miraheze ایں وکی دے ڈیٹابیس سرور دی طے شدہ سنبھال کریندا پئے۔ مہربانی کر تے بعد وچ ول کوشش کرو۔",
+	"wiki-unscheduled-database-maintenance": "Miraheze ایں وکی دے ڈیٹابیس سرور دی غیر طے شدہ سنبھال کریندا پئے۔ مہربانی کر تے بعد وچ ول کوشش کرو۔",
+	"custom-domain-instructions": "کسٹم ڈومیناں کیتے راہنمائی",
+	"database-maintenance-join-discord": "ودھ معلومات کیتے Miraheze Discord سرور نال جُڑو",
+	"did-you-mean": "تہاݙا مطلب ایہ ہئی:",
+	"deletedwiki": "وکی مٹا ݙتی ڳئی ہے",
+	"deletedwiki-body": "ایہ وکی درخواست تے، غیر فعالیت پاروں، یا پالیسی دی خلاف ورزی پاروں مٹا ݙتی ڳئی ہے۔",
+	"missingwiki": "وکی کائنی لبھا",
+	"notfound": "کائنی لبھا",
+	"gateway-timeout": "گیٹ وے ٹائم آؤٹ",
+	"get-help": "مدد گھنو",
+	"504-gateway-timeout": "504 گیٹ وے ٹائم آؤٹ",
+	"page-not-found": "ورقہ کائنی لبھیا",
+	"page-not-found-alternatively": "[/|مکھ ورقے] تے ونڄݨ دی کوشش کرو یا ایں قسم دی خرابی بارے [https://en.wikipedia.org/wiki/HTTP_404|ودھ معلومات] پڑھو۔",
+	"page-not-found-mainpage": "مکھ ورقے تے ونڄو",
+	"page-not-found-learnmore": "ٻیا سِکھو",
+	"page-not-found-more": "اساکوں ایہ ورقہ کائنی لبھا۔ اپݨے ہجے جانچو تے ول کوشش کرو یا اُتے آلے لنک تے کلک کرو۔",
+	"tryagainlater": "بعد وچ ول کوشش کرو۔",
+	"unknownwiki": "ڈومین دی ترتیب غلط ہے",
+	"unknownwiki-body": "ایہ ڈومین Miraheze دو اشارہ کریندے، پر ایندی خدمت کیتے کوئی وکی ترتیب کائنی ݙتی ڳئی۔ جے تساں کسٹم ڈومین دی درخواست ݙتی ہے تاں کجھ منٹاں بعد ول آؤ۔",
+	"wiki-directory": "ڈائریکٹری",
+	"wiki-not-found": "اساکوں ایہ وکی کائنی لبھا۔ اپݨے ہجے جانچو تے ول کوشش کرو۔",
+	"wiki-not-found-archiveorg": "Archive.org تے تلاش کرو",
+	"wiki-not-found-bureaucrat": "جے تساں وکی دے بیوروکریٹ ہو تاں:",
+	"wiki-not-found-browse": "ایہ وکی ساݙے سروراں تے موجود کائنی۔ تساں ساݙے نیٹ ورک تے وکیاں [https://meta.miraheze.org/wiki/Special:WikiDiscover|ایتھاں] ݙیکھ سڳدو یا [https://archive.org/search.php?query=miraheze|archive.org دے آرکائیو ݙیکھو]۔",
+	"wiki-not-found-contact": "جے ایہ مسئلہ ہے تاں مہربانی کر تے [https://meta.miraheze.org/wiki/Special:MyLanguage/Help_center|ساݙے نال رابطہ کرو]۔",
+	"wiki-not-found-goback": "پچھلا ورقہ",
+	"wiki-not-found-learnmore": "Miraheze Meta تے ودھ ڄاݨو",
+	"wiki-not-found-meta": "Miraheze Meta تے ونڄو",
+	"wiki-not-found-more": "میں کیا کر سڳداں؟",
+	"wiki-not-found-startwiki": "ایہ وکی شروع کرو",
+	"wiki-not-found-visitor": "جے تساں وکی دے مہمان ہو تاں:"
+}
